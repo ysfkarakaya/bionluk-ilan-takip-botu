@@ -1,0 +1,29 @@
+{
+  "bionluk": {
+    "username": "KULLANICI_ADI",
+    "password": "SIFRE"
+  },
+  "notifications": {
+    "telegram": {
+      "enabled": false,
+      "botToken": "",
+      "chatId": ""
+    },
+    "netgsm": {
+      "enabled": false,
+      "usercode": "",
+      "password": "",
+      "header": "",
+      "phone": ""
+    },
+    "email": {
+      "enabled": false,
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "user": "",
+      "pass": "",
+      "to": ""
+    }
+  }
+}

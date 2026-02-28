@@ -1,0 +1,8 @@
+config.json
+cookies.json
+requests.json
+node_modules/
+error_state.json
+.vscode/
+.idea/
+*.log
